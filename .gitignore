@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets: the Odds API key lives in an environment variable, never in a file.
+.env
+*.key
+*.pem
+
+# Trading logs and scorecards (personal results; keep them local)
+mm_fills.csv
+rewards_estimate.csv
+arb_log.csv
+*.log
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
